@@ -1,1 +1,1 @@
-<h2>climbing-stairs Notes</h2><hr>[ Countdown 20m, actual time taken: 30m 56s ]
+<h2>climbing-stairs Notes</h2><hr>[ Countdown 20m, actual time taken: 2m 42s ]
