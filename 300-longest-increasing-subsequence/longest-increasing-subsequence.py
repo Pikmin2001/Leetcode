@@ -1,7 +1,7 @@
 class Solution:
     def lengthOfLIS(self, nums: list[int]) -> int:
-        dp = [1] * len(nums)
-        dp[len(nums)-1] = 1
+        dp = [1] * (len(nums)+1)
+
         for i in range(len(nums)-1, -1, -1):
             for j in range(i, len(nums)):
                 if nums[i] < nums[j]:
