@@ -1,1 +1,1 @@
-<h2>word-break Notes</h2><hr>[ Countdown 20m, actual time taken: 21m 34s ]
+<h2>word-break Notes</h2><hr>[ Countdown 15m, actual time taken: 4m 32s ]
