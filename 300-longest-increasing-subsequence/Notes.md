@@ -1,1 +1,1 @@
-<h2>longest-increasing-subsequence Notes</h2><hr>[ Countdown 20m, actual time taken: 11m 57s ]
+<h2>longest-increasing-subsequence Notes</h2><hr>[ Countdown 20m, actual time taken: 8m 20s ]
